@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <div class="container">
+        <label for="nameInput">Enter Your Name</label>
+        <input type="text" id="nameInput" placeholder="Type your name here" autocomplete="off">
+        <button id="greetBtn">Greet</button>
+        <div id="greetingOutput"></div>
+    </div>
+    
+    <!-- Container strictly for absolute-positioned animations -->
+    <div id="animationContainer"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
